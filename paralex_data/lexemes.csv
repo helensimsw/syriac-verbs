@@ -1,0 +1,468 @@
+lexeme_id,root,binyan,source,label,gloss,comment,POS,language_ID,inflection_class
+KTB_peal,KTB,peal,thackston1999introduction,KTB_peal,write,,verb,clas1252,sound
+KTB_pael,KTB,pael,thackston1999introduction,KTB_pael,enroll,,verb,clas1252,sound
+KTB_afel,KTB,afel,thackston1999introduction,KTB_afel,compose,,verb,clas1252,sound
+KTB_ethpeel,KTB,ethpeel,thackston1999introduction,KTB_ethpeel,be written,,verb,clas1252,sound
+KTB_ethpaal,KTB,ethpaal,thackston1999introduction,KTB_ethpaal,,,verb,clas1252,sound
+KTB_ettafal,KTB,ettafal,thackston1999introduction,KTB_ettafal,,,verb,clas1252,sound
+GLY_peal,GLY,peal,thackston1999introduction,GLY_peal,reveal,,verb,clas1252,III-weak
+GLY_pael,GLY,pael,thackston1999introduction,GLY_pael,uncover,,verb,clas1252,III-weak
+GLY_afel,GLY,afel,thackston1999introduction,GLY_afel,banish,,verb,clas1252,III-weak
+GLY_ethpeel,GLY,ethpeel,thackston1999introduction,GLY_ethpeel,be revealed,,verb,clas1252,III-weak
+GLY_ethpaal,GLY,ethpaal,thackston1999introduction,GLY_ethpaal,be uncovered,,verb,clas1252,III-weak
+GLY_ettafal,GLY,ettafal,thackston1999introduction,GLY_ettafal,be exiled,,verb,clas1252,III-weak
+YLD_peal,YLD,peal,thackston1999introduction,YLD_peal,bear (children),,verb,clas1252,I-y
+YLD_pael,YLD,pael,thackston1999introduction,YLD_pael,be midwife for,,verb,clas1252,I-y
+YLD_afel,YLD,afel,thackston1999introduction,YLD_afel,beget,,verb,clas1252,I-y
+YLD_ethpeel,YLD,ethpeel,thackston1999introduction,YLD_ethpeel,be born,,verb,clas1252,I-y
+YLD_ethpaal,YLD,ethpaal,thackston1999introduction,YLD_ethpaal,be derived,,verb,clas1252,I-y
+YLD_ettafal,YLD,ettafal,thackston1999introduction,YLD_ettafal,be begotten,,verb,clas1252,I-y
+NDD_peal,NDD,peal,thackston1999introduction,NDD_peal,"be unable to sleep, be detestable",,verb,clas1252,geminate
+NDD_pael,NDD,pael,thackston1999introduction,NDD_pael,shrink from,,verb,clas1252,geminate
+NDD_afel,NDD,afel,thackston1999introduction,NDD_afel,"drive away sleep, be detested",,verb,clas1252,geminate
+NDD_ethpeel,NDD,ethpeel,thackston1999introduction,NDD_ethpeel,"be restless, contaminated",,verb,clas1252,geminate
+NDD_ethpaal,NDD,ethpaal,thackston1999introduction,NDD_ethpaal,show disdain,,verb,clas1252,geminate
+NDD_ettafal,NDD,ettafal,thackston1999introduction,NDD_ettafal,,,verb,clas1252,geminate
+NṬR_peal,NṬR,peal,thackston1999introduction,NṬR_peal,watch over,,verb,clas1252,sound
+NṬR_pael,NṬR,pael,thackston1999introduction,NṬR_pael,guard,,verb,clas1252,sound
+NṬR_afel,NṬR,afel,thackston1999introduction,NṬR_afel,entrust,,verb,clas1252,sound
+NṬR_ethpeel,NṬR,ethpeel,thackston1999introduction,NṬR_ethpeel,be watched,,verb,clas1252,sound
+NṬR_ethpaal,NṬR,ethpaal,thackston1999introduction,NṬR_ethpaal,be protected,,verb,clas1252,sound
+NṬR_ettafal,NṬR,ettafal,thackston1999introduction,NṬR_ettafal,,,verb,clas1252,sound
+SWM_peal,SWM,peal,thackston1999introduction,SWM_peal,put,,verb,clas1252,II-weak
+ṬWB_pael,ṬWB,pael,thackston1999introduction,ṬWB_pael,prepare,,verb,clas1252,II-weak
+QWM_afel,QWM,afel,thackston1999introduction,QWM_afel,set up,,verb,clas1252,II-weak
+ṬWB_ethpaal,ṬWB,ethpaal,thackston1999introduction,ṬWB_ethpaal,be prepared,,verb,clas1252,II-weak
+SWM_ettafal,SWM,ettafal,thackston1999introduction,SWM_ettafal,be put,,verb,clas1252,II-weak
+ḤDY_peal,ḤDY,peal,thackston1999introduction,ḤDY_peal,rejoice,,verb,clas1252,III-weak
+ḤDY_afel,ḤDY,afel,thackston1999introduction,ḤDY_afel,cause someone to rejoice,,verb,clas1252,III-weak
+ḤDY_pael,ḤDY,pael,CAL,ḤDY_pael,please,,verb,clas1252,III-weak
+ḤDY_ethpeel,ḤDY,ethpeel,CAL,ḤDY_ethpeel,enjoy oneself,,verb,clas1252,III-weak
+ḤDY_ethpaal,ḤDY,ethpaal,CAL,ḤDY_ethpaal,enjoy oneself,,verb,clas1252,III-weak
+SLQ_peal,SLQ,peal,thackston1999introduction,SLQ_peal,go up,,verb,clas1252,sound
+SLQ_afel,SLQ,afel,thackston1999introduction,SLQ_afel,lift up,,verb,clas1252,sound
+SLQ_ethpaal,SLQ,ethpaal,thackston1999introduction,SLQ_ethpaal,be lifted up,,verb,clas1252,sound
+ʾMR_peal,ʾMR,peal,thackston1999introduction,ʾMR_peal,say,,verb,clas1252,I-ālap
+ʾMR_ethpeel,ʾMR,ethpeel,thackston1999introduction,ʾMR_ethpeel,be said,,verb,clas1252,I-ālap
+MWT_peal,MWT,peal,thackston1999introduction,MWT_peal,die,,verb,clas1252,II-weak
+MWT_afel,MWT,afel,thackston1999introduction,MWT_afel,put to death,,verb,clas1252,II-weak
+ʿLL_peal,ʿLL,peal,thackston1999introduction,ʿLL_peal,enter,,verb,clas1252,geminate
+ʿLL_afel,ʿLL,afel,thackston1999introduction,ʿLL_afel,allow in,,verb,clas1252,geminate
+ŠʾL_peal,ŠʾL,peal,thackston1999introduction,ŠʾL_peal,ask,,verb,clas1252,II-ālap
+ŠʾL_pael,ŠʾL,pael,thackston1999introduction,ŠʾL_pael,ask questions of,,verb,clas1252,II-ālap
+ŠʾL_afel,ŠʾL,afel,thackston1999introduction,ŠʾL_afel,lend,,verb,clas1252,II-ālap
+ŠʾL_ethpeel,ŠʾL,ethpeel,thackston1999introduction,ŠʾL_ethpeel,be asked,,verb,clas1252,II-ālap
+ŠʾL_ethpaal,ŠʾL,ethpaal,thackston1999introduction,ŠʾL_ethpaal,be asked questions,,verb,clas1252,II-ālap
+ʾKL_peal,ʾKL,peal,thackston1999introduction,ʾKL_peal,eat,,verb,clas1252,I-ālap
+QRB_peal,QRB,peal,thackston1999introduction,QRB_peal,approach,,verb,clas1252,sound
+QRB_pael,QRB,pael,thackston1999introduction,QRB_pael,put near,,verb,clas1252,sound
+QRB_afel,QRB,afel,thackston1999introduction,QRB_afel,do battle with,,verb,clas1252,sound
+QRB_ethpaal,QRB,ethpaal,thackston1999introduction,QRB_ethpaal,approach,,verb,clas1252,sound
+ʿBD_peal,ʿBD,peal,thackston1999introduction,ʿBD_peal,do,,verb,clas1252,sound
+ʿBD_afel,ʿBD,afel,thackston1999introduction,ʿBD_afel,make work,,verb,clas1252,sound
+ʿBD_ettafal,ʿBD,ettafal,thackston1999introduction,ʿBD_ettafal,be put to work,,verb,clas1252,sound
+ʾBD_peal,ʾBD,peal,thackston1999introduction,ʾBD_peal,perish,,verb,clas1252,I-ālap
+ʾBD_afel,ʾBD,afel,thackston1999introduction,ʾBD_afel,make perish,,verb,clas1252,I-ālap
+ʾZL_peal,ʾZL,peal,thackston1999introduction,ʾZL_peal,go,,verb,clas1252,I-ālap
+ʾḤD_peal,ʾḤD,peal,thackston1999introduction,ʾḤD_peal,take,,verb,clas1252,I-ālap
+ʾḤD_ethpeel,ʾḤD,ethpeel,thackston1999introduction,ʾḤD_ethpeel,be shut,,verb,clas1252,I-ālap
+ʾḤD_afel,ʾḤD,afel,thackston1999introduction,ʾḤD_afel,delay,,verb,clas1252,I-ālap
+ʾLP_pael,ʾLP,pael,thackston1999introduction,ʾLP_pael,teach,,verb,clas1252,I-ālap
+ʾLṢ_peal,ʾLṢ,peal,thackston1999introduction,ʾLṢ_peal,compel,,verb,clas1252,I-ālap
+ʾSR_peal,ʾSR,peal,thackston1999introduction,ʾSR_peal,bind,,verb,clas1252,I-ālap
+BRY_peal,BRY,peal,thackston1999introduction,BRY_peal,create,,verb,clas1252,III-weak
+BRY_ethpeel,BRY,ethpeel,thackston1999introduction,BRY_ethpeel,be created,,verb,clas1252,III-weak
+BKA_peal,BKY,peal,thackston1999introduction,BKA_peal,weep,,verb,clas1252,III-weak
+BNA_peal,BNY,peal,thackston1999introduction,BNA_peal,build,,verb,clas1252,III-weak
+BNA_ethpeel,BNY,ethpeel,thackston1999introduction,BNA_ethpeel,be built,,verb,clas1252,III-weak
+BRK_peal,BRK,peal,thackston1999introduction,BRK_peal,kneel,,verb,clas1252,sound
+BRK_pael,BRK,pael,thackston1999introduction,BRK_pael,bless,,verb,clas1252,sound
+BRK_ethpaal,BRK,ethpaal,thackston1999introduction,BRK_ethpaal,be blessed,,verb,clas1252,sound
+BSY_peal,BSY,peal,thackston1999introduction,BSY_peal,despise,,verb,clas1252,III-weak
+BʿY_peal,BʿY,peal,thackston1999introduction,BʿY_peal,seek,,verb,clas1252,III-weak
+BʿY_ethpeel,BʿY,ethpeel,thackston1999introduction,BʿY_ethpeel,be necessary,,verb,clas1252,III-weak
+BʿṬ_peal,BʿṬ,peal,thackston1999introduction,BʿṬ_peal,spur,,verb,clas1252,sound
+GBY_peal,GBY,peal,thackston1999introduction,GBY_peal,choose,,verb,clas1252,III-weak
+BṢY_pael,BṢY,pael,thackston1999introduction,BṢY_pael,find out,,verb,clas1252,III-weak
+GBL_peal,GBL,peal,thackston1999introduction,GBL_peal,form,,verb,clas1252,sound
+BQY_ethpaal,BQY,ethpaal,thackston1999introduction,BQY_ethpaal,scrutinize,,verb,clas1252,III-weak
+GLP_peal,GLP,peal,thackston1999introduction,GLP_peal,carve,,verb,clas1252,sound
+GDP_pael,GDP,pael,thackston1999introduction,GDP_pael,revile,,verb,clas1252,sound
+GDP_ethpaal,GDP,ethpaal,thackston1999introduction,GDP_ethpaal,be reviled,,verb,clas1252,sound
+GDŠ_peal,GDŠ,peal,thackston1999introduction,GDŠ_peal,happen,,verb,clas1252,sound
+GNB_peal,GNB,peal,thackston1999introduction,GNB_peal,steal,,verb,clas1252,sound
+GS_afel,GS,afel,thackston1999introduction,GS_afel,recline at table,,verb,clas1252,geminate
+GʿL_ethpeel,GʿL,ethpeel,thackston1999introduction,GʿL_ethpeel,be commited,,verb,clas1252,sound
+GWR_peal,GWR,peal,thackston1999introduction,GWR_peal,commit adultry,,verb,clas1252,II-weak
+GR_peal,GR,peal,thackston1999introduction,GR_peal,drag,,verb,clas1252,geminate
+DBḤ_pael,DBḤ,pael,thackston1999introduction,DBḤ_pael,sacrifice,,verb,clas1252,sound
+DBR_peal,DBR,peal,thackston1999introduction,DBR_peal,lead,,verb,clas1252,sound
+DBR_pael,DBR,pael,thackston1999introduction,DBR_pael,rule,,verb,clas1252,sound
+GLD_afel,GLD,afel,thackston1999introduction,GLD_afel,freeze,,verb,clas1252,sound
+DLQ_peal,DLQ,peal,thackston1999introduction,DLQ_peal,be lit,,verb,clas1252,sound
+DLQ_afel,DLQ,afel,thackston1999introduction,DLQ_afel,light,,verb,clas1252,sound
+DWṢ_peal,DWṢ,peal,thackston1999introduction,DWṢ_peal,exult,,verb,clas1252,II-weak
+DMY_peal,DMY,peal,thackston1999introduction,DMY_peal,seem,,verb,clas1252,III-weak
+DMY_ethpaal,DMY,ethpaal,thackston1999introduction,DMY_ethpaal,resemble,,verb,clas1252,III-weak
+DWN_peal,DWN,peal,thackston1999introduction,DWN_peal,judge,,verb,clas1252,II-weak
+DWQ_afel,DWQ,afel,thackston1999introduction,DWQ_afel,look out (of),,verb,clas1252,II-weak
+DWŠ_peal,DWŠ,peal,thackston1999introduction,DWŠ_peal,tread,,verb,clas1252,II-weak
+DWŠ_pael,DWŠ,pael,thackston1999introduction,DWŠ_pael,trample,,verb,clas1252,II-weak
+DMK_peal,DMK,peal,thackston1999introduction,DMK_peal,sleep,,verb,clas1252,sound
+DMR_ethpaal,DMR,ethpaal,thackston1999introduction,DMR_ethpaal,be astonished,,verb,clas1252,sound
+DḤL_peal,DḤL,peal,thackston1999introduction,DḤL_peal,be afraid,,verb,clas1252,sound
+DḤL_afel,DḤL,afel,thackston1999introduction,DḤL_afel,make afraid,,verb,clas1252,sound
+DNY_ethpeel,DNY,ethpeel,thackston1999introduction,DNY_ethpeel,agree,,verb,clas1252,III-weak
+DNḤ_peal,DNḤ,peal,thackston1999introduction,DNḤ_peal,rise (sun),,verb,clas1252,sound
+DNḤ_afel,DNḤ,afel,thackston1999introduction,DNḤ_afel,make rise (sun),,verb,clas1252,sound
+DʿK_peal,DʿK,peal,thackston1999introduction,DʿK_peal,go out (lamp),,verb,clas1252,sound
+DRK_afel,DRK,afel,thackston1999introduction,DRK_afel,overtake,,verb,clas1252,sound
+DKY_peal,DKY,peal,thackston1999introduction,DKY_peal,be pure,,verb,clas1252,III-weak
+DKY_pael,DKY,pael,thackston1999introduction,DKY_pael,heal,,verb,clas1252,III-weak
+DKY_ethpaal,DKY,ethpaal,thackston1999introduction,DKY_ethpaal,be healed,,verb,clas1252,III-weak
+DRŠ_peal,DRŠ,peal,thackston1999introduction,DRŠ_peal,dispute,,verb,clas1252,sound
+DRŠ_pael,DRŠ,pael,thackston1999introduction,DRŠ_pael,instruct,,verb,clas1252,sound
+DRŠ_ethpaal,DRŠ,ethpaal,thackston1999introduction,DRŠ_ethpaal,exercise,,verb,clas1252,sound
+DKR_peal,DKR,peal,thackston1999introduction,DKR_peal,(be) remember(ed),,verb,clas1252,sound
+DKR_ethpeel,DKR,ethpeel,thackston1999introduction,DKR_ethpeel,remember,,verb,clas1252,sound
+DKR_ethpaal,DKR,ethpaal,thackston1999introduction,DKR_ethpaal,be midful,,verb,clas1252,sound
+HGY_ethpaal,HGY,ethpaal,thackston1999introduction,HGY_ethpaal,mediate,,verb,clas1252,III-weak
+HG_ethpaal,HG,ethpaal,thackston1999introduction,HG_ethpaal,imagine,,verb,clas1252,geminate
+HGR_afel,HGR,afel,thackston1999introduction,HGR_afel,become muslim,,verb,clas1252,sound
+HD_afel,HD,afel,thackston1999introduction,HD_afel,bother,,verb,clas1252,geminate
+ZBN_peal,ZBN,peal,thackston1999introduction,ZBN_peal,buy,,verb,clas1252,sound
+ZBN_pael,ZBN,pael,thackston1999introduction,ZBN_pael,sell,,verb,clas1252,sound
+HLK_pael,HLK,pael,thackston1999introduction,HLK_pael,walk,,verb,clas1252,sound
+ZHR_pael,ZHR,pael,thackston1999introduction,ZHR_pael,warn,,verb,clas1252,sound
+ZHR_ethpaal,ZHR,ethpaal,thackston1999introduction,ZHR_ethpaal,beware of,,verb,clas1252,sound
+HL_pael,HL,pael,thackston1999introduction,HL_pael,praise,,verb,clas1252,geminate
+HL_afel,HL,afel,thackston1999introduction,HL_afel,mock,,verb,clas1252,geminate
+HMY_afel,HMY,afel,thackston1999introduction,HMY_afel,neglect,,verb,clas1252,III-weak
+ZWḤ_pael,ZWḤ,pael,thackston1999introduction,ZWḤ_pael,solemnize,,verb,clas1252,II-weak
+HPK_peal,HPK,peal,thackston1999introduction,HPK_peal,return (intr.),,verb,clas1252,sound
+HPK_pael,HPK,pael,thackston1999introduction,HPK_pael,return (tr.),,verb,clas1252,sound
+HPK_ethpaal,HPK,ethpaal,thackston1999introduction,HPK_ethpaal,be converted,,verb,clas1252,sound
+ZWʿ_peal,ZWʿ,peal,thackston1999introduction,ZWʿ_peal,treamble,,verb,clas1252,II-weak
+ZKY_peal,ZKY,peal,thackston1999introduction,ZKY_peal,conquer,,verb,clas1252,III-weak
+ḤBŠ_peal,ḤBŠ,peal,thackston1999introduction,ḤBŠ_peal,imprison,,verb,clas1252,sound
+ZMN_pael,ZMN,pael,thackston1999introduction,ZMN_pael,invite,,verb,clas1252,sound
+ZMR_pael,ZMR,pael,thackston1999introduction,ZMR_pael,sing psalms,,verb,clas1252,sound
+ḤGR_peal,ḤGR,peal,thackston1999introduction,ḤGR_peal,be lame,,verb,clas1252,sound
+ḤGR_afel,ḤGR,afel,thackston1999introduction,ḤGR_afel,stumble,,verb,clas1252,sound
+ZNY_peal,ZNY,peal,thackston1999introduction,ZNY_peal,commit adultry with,,verb,clas1252,III-weak
+ZQP_peal,ZQP,peal,thackston1999introduction,ZQP_peal,raise up,,verb,clas1252,sound
+ZQP_ethpeel,ZQP,ethpeel,thackston1999introduction,ZQP_ethpeel,be cruxified,,verb,clas1252,sound
+ZQR_peal,ZQR,peal,thackston1999introduction,ZQR_peal,compose,,verb,clas1252,sound
+ZRʿ_peal,ZRʿ,peal,thackston1999introduction,ZRʿ_peal,sow,,verb,clas1252,sound
+ḤWB_peal,ḤWB,peal,thackston1999introduction,ḤWB_peal,succomb,,verb,clas1252,II-weak
+ḤWB_pael,ḤWB,pael,thackston1999introduction,ḤWB_pael,condemn,,verb,clas1252,II-weak
+ḤB_peal,ḤB,peal,thackston1999introduction,ḤB_peal,burn,,verb,clas1252,geminate
+ḤB_afel,ḤB,afel,thackston1999introduction,ḤB_afel,love,,verb,clas1252,geminate
+ḤBṬ_peal,ḤBṬ,peal,thackston1999introduction,ḤBṬ_peal,beat,,verb,clas1252,sound
+ḤBṬ_pael,ḤBṬ,pael,thackston1999introduction,ḤBṬ_pael,keep beating,,verb,clas1252,sound
+ḤWṬ_peal,ḤWṬ,peal,thackston1999introduction,ḤWṬ_peal,sew,,verb,clas1252,II-weak
+ḤBṢ_peal,ḤBṢ,peal,thackston1999introduction,ḤBṢ_peal,crowd,,verb,clas1252,sound
+ḤWS_peal,ḤWS,peal,thackston1999introduction,ḤWS_peal,have pity,,verb,clas1252,II-weak
+ḤLM_afel,ḤLM,afel,thackston1999introduction,ḤLM_afel,cure,,verb,clas1252,sound
+ḤWR_peal,ḤWR,peal,thackston1999introduction,ḤWR_peal,look,,verb,clas1252,II-weak
+ḤZY_peal,ḤZY,peal,thackston1999introduction,ḤZY_peal,see,,verb,clas1252,III-weak
+ḤZY_ethpeel,ḤZY,ethpeel,thackston1999introduction,ḤZY_ethpeel,be seen,,verb,clas1252,III-weak
+ḤZQ_peal,ḤZQ,peal,thackston1999introduction,ḤZQ_peal,travel,,verb,clas1252,sound
+ḤNY_ethpaal,ḤNY,ethpaal,thackston1999introduction,ḤNY_ethpaal,lean,,verb,clas1252,III-weak
+ḤṬP_peal,ḤṬP,peal,thackston1999introduction,ḤṬP_peal,snatch,,verb,clas1252,sound
+ḤNQ_peal,ḤNQ,peal,thackston1999introduction,ḤNQ_peal,choke (tr),,verb,clas1252,sound
+ḤNQ_ethpeel,ḤNQ,ethpeel,thackston1999introduction,ḤNQ_ethpeel,be choked,,verb,clas1252,sound
+ḤYL_pael,ḤYL,pael,thackston1999introduction,ḤYL_pael,confirm,,verb,clas1252,II-weak
+ḤYL_ethpaal,ḤYL,ethpaal,thackston1999introduction,ḤYL_ethpaal,be strong,,verb,clas1252,II-weak
+ḤPY_ethpaal,ḤPY,ethpaal,thackston1999introduction,ḤPY_ethpaal,be hidden from,,verb,clas1252,III-weak
+ḤRB_peal,ḤRB,peal,thackston1999introduction,ḤRB_peal,lay waste,,verb,clas1252,sound
+ḤRṬ_peal,ḤRṬ,peal,thackston1999introduction,ḤRṬ_peal,scratch,,verb,clas1252,sound
+ḤRK_peal,ḤRK,peal,thackston1999introduction,ḤRK_peal,burn,,verb,clas1252,sound
+ḤRK_ethpeel,ḤRK,ethpeel,thackston1999introduction,ḤRK_ethpeel,be burned,,verb,clas1252,sound
+ḤRŠ_peal,ḤRŠ,peal,thackston1999introduction,ḤRŠ_peal,be scilent,,verb,clas1252,sound
+ṬWP_afel,ṬWP,afel,thackston1999introduction,ṬWP_afel,overwhelm,,verb,clas1252,II-weak
+ḤŠB_peal,ḤŠB,peal,thackston1999introduction,ḤŠB_peal,count,,verb,clas1252,sound
+ḤŠB_ethpaal,ḤŠB,ethpaal,thackston1999introduction,ḤŠB_ethpaal,plan,,verb,clas1252,sound
+ḤŠ_peal,ḤŠ,peal,thackston1999introduction,ḤŠ_peal,be sad,,verb,clas1252,geminate
+ḤTM_peal,ḤTM,peal,thackston1999introduction,ḤTM_peal,seal,,verb,clas1252,sound
+ṬLQ_ethpaal,ṬLQ,ethpaal,thackston1999introduction,ṬLQ_ethpaal,be finished,,verb,clas1252,sound
+ṬʿY_peal,ṬʿY,peal,thackston1999introduction,ṬʿY_peal,wander,,verb,clas1252,III-weak
+ṬʿY_ethpeel,ṬʿY,ethpeel,thackston1999introduction,ṬʿY_ethpeel,be forgotten,,verb,clas1252,III-weak
+ṬBʿ_peal,ṬBʿ,peal,thackston1999introduction,ṬBʿ_peal,sink (intr.),,verb,clas1252,sound
+ṬBʿ_pael,ṬBʿ,pael,thackston1999introduction,ṬBʿ_pael,submerge (tr.),,verb,clas1252,sound
+ṬBʿ_ethpeel,ṬBʿ,ethpeel,thackston1999introduction,ṬBʿ_ethpeel,be imprinted,,verb,clas1252,sound
+ṬRY_ethpaal,ṬRY,ethpaal,thackston1999introduction,ṬRY_ethpaal,dash,,verb,clas1252,III-weak
+ṬŠY_pael,ṬŠY,pael,thackston1999introduction,ṬŠY_pael,hide,,verb,clas1252,III-weak
+ṬŠY_afel,ṬŠY,afel,thackston1999introduction,ṬŠY_afel,store in secret place,,verb,clas1252,III-weak
+ṬŠY_ethpaal,ṬŠY,ethpaal,thackston1999introduction,ṬŠY_ethpaal,hide oneself,,verb,clas1252,III-weak
+YBŠ_pael,YBŠ,pael,thackston1999introduction,YBŠ_pael,dry,,verb,clas1252,I-y
+YLP_peal,YLP,peal,thackston1999introduction,YLP_peal,learn,,verb,clas1252,I-y
+YDʿ_afel,YDʿ,afel,thackston1999introduction,YDʿ_afel,inform,,verb,clas1252,I-y
+YDʿ_ethpeel,YDʿ,ethpeel,thackston1999introduction,YDʿ_ethpeel,be known,,verb,clas1252,I-y
+YSP_afel,YSP,afel,thackston1999introduction,YSP_afel,add,,verb,clas1252,I-y
+YSP_ettafal,YSP,ettafal,thackston1999introduction,YSP_ettafal,increase,,verb,clas1252,I-y
+YQD_peal,YQD,peal,thackston1999introduction,YQD_peal,burn (intr.),,verb,clas1252,I-y
+YQD_afel,YQD,afel,thackston1999introduction,YQD_afel,ignite,,verb,clas1252,I-y
+YQR_pael,YQR,pael,thackston1999introduction,YQR_pael,honor,,verb,clas1252,I-y
+YRT_peal,YRT,peal,thackston1999introduction,YRT_peal,inherit,,verb,clas1252,I-y
+YRT_afel,YRT,afel,thackston1999introduction,YRT_afel,bequeath,,verb,clas1252,I-y
+YŠṬ_afel,YŠṬ,afel,thackston1999introduction,YŠṬ_afel,offer,,verb,clas1252,I-y
+YḤL_afel,YḤL,afel,thackston1999introduction,YḤL_afel,become exhausted,,verb,clas1252,I-y
+KLY_peal,KLY,peal,thackston1999introduction,KLY_peal,forbid,,verb,clas1252,III-weak
+KLY_ethpeel,KLY,ethpeel,thackston1999introduction,KLY_ethpeel,be withheld,,verb,clas1252,III-weak
+KL_pael,KL,pael,thackston1999introduction,KL_pael,crown,,verb,clas1252,geminate
+KL_ethpaal,KL,ethpaal,thackston1999introduction,KL_ethpaal,be crowned,,verb,clas1252,geminate
+KHN_pael,KHN,pael,thackston1999introduction,KHN_pael,serve as a priest,,verb,clas1252,sound
+KLŠ_pael,KLŠ,pael,thackston1999introduction,KLŠ_pael,plaster,,verb,clas1252,sound
+KMR_ethpeel,KMR,ethpeel,thackston1999introduction,KMR_ethpeel,be sad,,verb,clas1252,sound
+KNY_ethpaal,KNY,ethpaal,thackston1999introduction,KNY_ethpaal,be called,,verb,clas1252,III-weak
+KNŠ_peal,KNŠ,peal,thackston1999introduction,KNŠ_peal,gather,,verb,clas1252,sound
+KNŠ_pael,KNŠ,pael,thackston1999introduction,KNŠ_pael,assemble,,verb,clas1252,sound
+KNŠ_ethpaal,KNŠ,ethpaal,thackston1999introduction,KNŠ_ethpaal,be assembled,,verb,clas1252,sound
+KSY_peal,KSY,peal,thackston1999introduction,KSY_peal,clothe,,verb,clas1252,III-weak
+KSY_pael,KSY,pael,thackston1999introduction,KSY_pael,hide,,verb,clas1252,III-weak
+KPN_peal,KPN,peal,thackston1999introduction,KPN_peal,hunger,,verb,clas1252,sound
+KPR_peal,KPR,peal,thackston1999introduction,KPR_peal,renounce,,verb,clas1252,sound
+KRY_peal,KRY,peal,thackston1999introduction,KRY_peal,be sad,,verb,clas1252,III-weak
+KRH_ethpeel,KRH,ethpeel,thackston1999introduction,KRH_ethpeel,get sick,,verb,clas1252,sound
+LB_ethpaal,LB,ethpaal,thackston1999introduction,LB_ethpaal,take heart,,verb,clas1252,geminate
+KRZ_afel,KRZ,afel,thackston1999introduction,KRZ_afel,proclaim,,verb,clas1252,sound
+KRZ_ethpeel,KRZ,ethpeel,thackston1999introduction,KRZ_ethpeel,be proclaimed,,verb,clas1252,sound
+LBK_peal,LBK,peal,thackston1999introduction,LBK_peal,hold,,verb,clas1252,sound
+LBŠ_peal,LBŠ,peal,thackston1999introduction,LBŠ_peal,wear,,verb,clas1252,sound
+LBŠ_afel,LBŠ,afel,thackston1999introduction,LBŠ_afel,clothe,,verb,clas1252,sound
+KRK_peal,KRK,peal,thackston1999introduction,KRK_peal,wrap,,verb,clas1252,sound
+KRK_pael,KRK,pael,thackston1999introduction,KRK_pael,twist,,verb,clas1252,sound
+KRK_ethpaal,KRK,ethpaal,thackston1999introduction,KRK_ethpaal,be twisted,,verb,clas1252,sound
+LWṬ_peal,LWṬ,peal,thackston1999introduction,LWṬ_peal,curse,,verb,clas1252,II-weak
+KŠY_ethpeel,KŠY,ethpeel,thackston1999introduction,KŠY_ethpeel,be piled up,,verb,clas1252,III-weak
+KŠL_afel,KŠL,afel,thackston1999introduction,KŠL_afel,offend,,verb,clas1252,sound
+LḤŠ_pael,LḤŠ,pael,thackston1999introduction,LḤŠ_pael,whisper,,verb,clas1252,sound
+KTR_pael,KTR,pael,thackston1999introduction,KTR_pael,tarry,,verb,clas1252,sound
+LʿS_peal,LʿS,peal,thackston1999introduction,LʿS_peal,partake,,verb,clas1252,sound
+MHR_ethpaal,MHR,ethpaal,thackston1999introduction,MHR_ethpaal,be skilled,,verb,clas1252,sound
+MḤY_peal,MḤY,peal,thackston1999introduction,MḤY_peal,smite,,verb,clas1252,III-weak
+MḤL_ethpaal,MḤL,ethpaal,thackston1999introduction,MḤL_ethpaal,grow feeble,,verb,clas1252,sound
+MṬY_peal,MṬY,peal,thackston1999introduction,MṬY_peal,arrive,,verb,clas1252,III-weak
+MṬY_pael,MṬY,pael,thackston1999introduction,MṬY_pael,arrive at,,verb,clas1252,III-weak
+MLY_peal,MLY,peal,thackston1999introduction,MLY_peal,be full,,verb,clas1252,III-weak
+MLY_pael,MLY,pael,thackston1999introduction,MLY_pael,fill,,verb,clas1252,III-weak
+MLY_ethpeel,MLY,ethpeel,thackston1999introduction,MLY_ethpeel,be filled,,verb,clas1252,III-weak
+MLY_ethpaal,MLY,ethpaal,thackston1999introduction,MLY_ethpaal,be filled,,verb,clas1252,III-weak
+MLK_peal,MLK,peal,thackston1999introduction,MLK_peal,advise,,verb,clas1252,sound
+MLK_afel,MLK,afel,thackston1999introduction,MLK_afel,appoint,,verb,clas1252,sound
+MLK_ethpeel,MLK,ethpeel,thackston1999introduction,MLK_ethpeel,be advised,,verb,clas1252,sound
+ML_pael,ML,pael,thackston1999introduction,ML_pael,speak,,verb,clas1252,geminate
+ML_ethpaal,ML,ethpaal,thackston1999introduction,ML_ethpaal,be spoken,,verb,clas1252,geminate
+MK_pael,MK,pael,thackston1999introduction,MK_pael,humble,,verb,clas1252,geminate
+MK_ethpaal,MK,ethpaal,thackston1999introduction,MK_ethpaal,be humbled,,verb,clas1252,geminate
+MRD_peal,MRD,peal,thackston1999introduction,MRD_peal,rebel,,verb,clas1252,sound
+MŠḤ_peal,MŠḤ,peal,thackston1999introduction,MŠḤ_peal,anoint,,verb,clas1252,sound
+MŠḤ_pael,MŠḤ,pael,thackston1999introduction,MŠḤ_pael,measure,,verb,clas1252,sound
+MṢY_peal,MṢY,peal,thackston1999introduction,MṢY_peal,be able,,verb,clas1252,III-weak
+MṢY_ethpeel,MṢY,ethpeel,thackston1999introduction,MṢY_ethpeel,be able,,verb,clas1252,III-weak
+NHR_afel,NHR,afel,thackston1999introduction,NHR_afel,illuminate,,verb,clas1252,sound
+NWḤ_peal,NWḤ,peal,thackston1999introduction,NWḤ_peal,be at rest,,verb,clas1252,II-weak
+NWḤ_afel,NWḤ,afel,thackston1999introduction,NWḤ_afel,give rest,,verb,clas1252,II-weak
+NWḤ_ettafal,NWḤ,ettafal,thackston1999introduction,NWḤ_ettafal,be rest,,verb,clas1252,II-weak
+NWM_peal,NWM,peal,thackston1999introduction,NWM_peal,sleep,,verb,clas1252,II-weak
+NḤT_peal,NḤT,peal,thackston1999introduction,NḤT_peal,go down,,verb,clas1252,sound
+NḤT_afel,NḤT,afel,thackston1999introduction,NḤT_afel,bring down,,verb,clas1252,sound
+NGD_pael,NGD,pael,thackston1999introduction,NGD_pael,beat,,verb,clas1252,sound
+NGR_afel,NGR,afel,thackston1999introduction,NGR_afel,be lengthy,,verb,clas1252,sound
+NKY_afel,NKY,afel,thackston1999introduction,NKY_afel,harm,,verb,clas1252,III-weak
+NKY_ettafal,NKY,ettafal,thackston1999introduction,NKY_ettafal,be harmed,,verb,clas1252,III-weak
+NKS_peal,NKS,peal,thackston1999introduction,NKS_peal,slaughter,,verb,clas1252,sound
+NKS_ethpeel,NKS,ethpeel,thackston1999introduction,NKS_ethpeel,be slaughtered,,verb,clas1252,sound
+NKP_ethpaal,NKP,ethpaal,thackston1999introduction,NKP_ethpaal,be shamed,,verb,clas1252,sound
+NQŠ_peal,NQŠ,peal,thackston1999introduction,NQŠ_peal,knock,,verb,clas1252,sound
+NŠB_peal,NŠB,peal,thackston1999introduction,NŠB_peal,blow,,verb,clas1252,sound
+NŠQ_peal,NŠQ,peal,thackston1999introduction,NŠQ_peal,kiss,,verb,clas1252,sound
+NSY_pael,NSY,pael,thackston1999introduction,NSY_pael,try,,verb,clas1252,III-weak
+SʾB_peal,SʾB,peal,thackston1999introduction,SʾB_peal,grow old,,verb,clas1252,II-ālap
+NPL_peal,NPL,peal,thackston1999introduction,NPL_peal,fall,,verb,clas1252,sound
+NPL_afel,NPL,afel,thackston1999introduction,NPL_afel,make fall,,verb,clas1252,sound
+SBH_pael,SBH,pael,thackston1999introduction,SBH_pael,make like,,verb,clas1252,sound
+SBR_peal,SBR,peal,thackston1999introduction,SBR_peal,think,,verb,clas1252,sound
+SBR_pael,SBR,pael,thackston1999introduction,SBR_pael,evangelize,,verb,clas1252,sound
+NPQ_peal,NPQ,peal,thackston1999introduction,NPQ_peal,go forth,,verb,clas1252,sound
+NPQ_afel,NPQ,afel,thackston1999introduction,NPQ_afel,case out,,verb,clas1252,sound
+SGD_peal,SGD,peal,thackston1999introduction,SGD_peal,worship,,verb,clas1252,sound
+NṢB_peal,NṢB,peal,thackston1999introduction,NṢB_peal,plant,,verb,clas1252,sound
+NṢB_ethpeel,NṢB,ethpeel,thackston1999introduction,NṢB_ethpeel,be planted,,verb,clas1252,sound
+SHD_peal,SHD,peal,thackston1999introduction,SHD_peal,witness,,verb,clas1252,sound
+SHD_pael,SHD,pael,thackston1999introduction,SHD_pael,testify,,verb,clas1252,sound
+SHD_afel,SHD,afel,thackston1999introduction,SHD_afel,bear witness,,verb,clas1252,sound
+NṢḤ_ethpaal,NṢḤ,ethpaal,thackston1999introduction,NṢḤ_ethpaal,be victorious,,verb,clas1252,sound
+NṢL_ethpeel,NṢL,ethpeel,thackston1999introduction,NṢL_ethpeel,pour over oneself,,verb,clas1252,sound
+SNY_peal,SNY,peal,thackston1999introduction,SNY_peal,hate,,verb,clas1252,III-weak
+SNQ_ethpeel,SNQ,ethpeel,thackston1999introduction,SNQ_ethpeel,need,,verb,clas1252,sound
+SʿR_peal,SʿR,peal,thackston1999introduction,SʿR_peal,visit,,verb,clas1252,sound
+SʿR_ethpeel,SʿR,ethpeel,thackston1999introduction,SʿR_ethpeel,be done,,verb,clas1252,sound
+SPQ_peal,SPQ,peal,thackston1999introduction,SPQ_peal,suffice,,verb,clas1252,sound
+SPQ_ethpaal,SPQ,ethpaal,thackston1999introduction,SPQ_ethpaal,be deprived,,verb,clas1252,sound
+SḤY_peal,SḤY,peal,thackston1999introduction,SḤY_peal,bathe,,verb,clas1252,III-weak
+SRD_ethpaal,SRD,ethpaal,thackston1999introduction,SRD_ethpaal,be terrified,,verb,clas1252,sound
+SKY_pael,SKY,pael,thackston1999introduction,SKY_pael,wait,,verb,clas1252,III-weak
+SKL_ethpaal,SKL,ethpaal,thackston1999introduction,SKL_ethpaal,percieve,,verb,clas1252,sound
+SRḤ_peal,SRḤ,peal,thackston1999introduction,SRḤ_peal,hurt,,verb,clas1252,sound
+ST_pael,ST,pael,thackston1999introduction,ST_pael,plant firmly,,verb,clas1252,geminate
+SMK_peal,SMK,peal,thackston1999introduction,SMK_peal,rest against,,verb,clas1252,sound
+SMK_ethpeel,SMK,ethpeel,thackston1999introduction,SMK_ethpeel,recline,,verb,clas1252,sound
+ʿWQ_afel,ʿWQ,afel,thackston1999introduction,ʿWQ_afel,distress,,verb,clas1252,II-weak
+ʿWQ_ettafal,ʿWQ,ettafal,thackston1999introduction,ʿWQ_ettafal,be distressed,,verb,clas1252,II-weak
+ʿWR_peal,ʿWR,peal,thackston1999introduction,ʿWR_peal,wake,,verb,clas1252,II-weak
+ʿWR_ettafal,ʿWR,ettafal,thackston1999introduction,ʿWR_ettafal,wake up,,verb,clas1252,II-weak
+ʿBR_peal,ʿBR,peal,thackston1999introduction,ʿBR_peal,cross,,verb,clas1252,sound
+ʿGL_pael,ʿGL,pael,thackston1999introduction,ʿGL_pael,roll away,,verb,clas1252,sound
+ʿṬP_peal,ʿṬP,peal,thackston1999introduction,ʿṬP_peal,return (intr.),,verb,clas1252,sound
+ʿṬP_pael,ʿṬP,pael,thackston1999introduction,ʿṬP_pael,give back,,verb,clas1252,sound
+ʿDL_peal,ʿDL,peal,thackston1999introduction,ʿDL_peal,find fault,,verb,clas1252,sound
+ʿKR_pael,ʿKR,pael,thackston1999introduction,ʿKR_pael,detain,,verb,clas1252,sound
+ʿDR_peal,ʿDR,peal,thackston1999introduction,ʿDR_peal,help,,verb,clas1252,sound
+ʿLY_pael,ʿLY,pael,thackston1999introduction,ʿLY_pael,raise,,verb,clas1252,III-weak
+ʿHD_ethpaal,ʿHD,ethpaal,thackston1999introduction,ʿHD_ethpaal,remember,,verb,clas1252,sound
+PWŠ_peal,PWŠ,peal,thackston1999introduction,PWŠ_peal,stay,,verb,clas1252,II-weak
+PḤM_pael,PḤM,pael,thackston1999introduction,PḤM_pael,compare,,verb,clas1252,sound
+PS_afel,PS,afel,thackston1999introduction,PS_afel,allow,,verb,clas1252,geminate
+PSQ_peal,PSQ,peal,thackston1999introduction,PSQ_peal,cut off,,verb,clas1252,sound
+PṢY_pael,PṢY,pael,thackston1999introduction,PṢY_pael,save,,verb,clas1252,III-weak
+PṢḤ_ethpeel,PṢḤ,ethpeel,thackston1999introduction,PṢḤ_ethpeel,be glad,,verb,clas1252,sound
+PQD_peal,PQD,peal,thackston1999introduction,PQD_peal,command,,verb,clas1252,sound
+PYS_afel,PYS,afel,thackston1999introduction,PYS_afel,convince,,verb,clas1252,II-weak
+PKR_peal,PKR,peal,thackston1999introduction,PKR_peal,bind,,verb,clas1252,sound
+PRG_afel,PRG,afel,thackston1999introduction,PRG_afel,shine,,verb,clas1252,sound
+PLG_pael,PLG,pael,thackston1999introduction,PLG_pael,divide,,verb,clas1252,sound
+PLG_ethpaal,PLG,ethpaal,thackston1999introduction,PLG_ethpaal,be divided,,verb,clas1252,sound
+PLḤ_peal,PLḤ,peal,thackston1999introduction,PLḤ_peal,plow,,verb,clas1252,sound
+PRḤ_peal,PRḤ,peal,thackston1999introduction,PRḤ_peal,fly,,verb,clas1252,sound
+PLṬ_peal,PLṬ,peal,thackston1999introduction,PLṬ_peal,escape,,verb,clas1252,sound
+PRS_peal,PRS,peal,thackston1999introduction,PRS_peal,spread,,verb,clas1252,sound
+PRS_ethpaal,PRS,ethpaal,thackston1999introduction,PRS_ethpaal,plot,,verb,clas1252,sound
+PNY_peal,PNY,peal,thackston1999introduction,PNY_peal,return,,verb,clas1252,III-weak
+PNY_pael,PNY,pael,thackston1999introduction,PNY_pael,answer,,verb,clas1252,III-weak
+PNY_afel,PNY,afel,thackston1999introduction,PNY_afel,lead back,,verb,clas1252,III-weak
+PNY_ethpeel,PNY,ethpeel,thackston1999introduction,PNY_ethpeel,revert,,verb,clas1252,III-weak
+PRʿ_peal,PRʿ,peal,thackston1999introduction,PRʿ_peal,reward,,verb,clas1252,sound
+ṢWR_peal,ṢWR,peal,thackston1999introduction,ṢWR_peal,depict,,verb,clas1252,II-weak
+PRQ_peal,PRQ,peal,thackston1999introduction,PRQ_peal,depart,,verb,clas1252,sound
+PRŠ_pael,PRŠ,pael,thackston1999introduction,PRŠ_pael,divide,,verb,clas1252,sound
+PŠṬ_peal,PŠṬ,peal,thackston1999introduction,PŠṬ_peal,spread,,verb,clas1252,sound
+ṢLY_pael,ṢLY,pael,thackston1999introduction,ṢLY_pael,pray,,verb,clas1252,III-weak
+ṢLY_ethpeel,ṢLY,ethpeel,thackston1999introduction,ṢLY_ethpeel,incline,,verb,clas1252,III-weak
+PŠR_peal,PŠR,peal,thackston1999introduction,PŠR_peal,melt,,verb,clas1252,sound
+ṢLB_peal,ṢLB,peal,thackston1999introduction,ṢLB_peal,crucify,,verb,clas1252,sound
+ṢLB_ethpeel,ṢLB,ethpeel,thackston1999introduction,ṢLB_ethpeel,be crucified,,verb,clas1252,sound
+PTḤ_peal,PTḤ,peal,thackston1999introduction,PTḤ_peal,open (intr.),,verb,clas1252,sound
+PTḤ_pael,PTḤ,pael,thackston1999introduction,PTḤ_pael,open (tr.),,verb,clas1252,sound
+PTḤ_ethpeel,PTḤ,ethpeel,thackston1999introduction,PTḤ_ethpeel,be opened,,verb,clas1252,sound
+QBL_pael,QBL,pael,thackston1999introduction,QBL_pael,receive,,verb,clas1252,sound
+QBR_peal,QBR,peal,thackston1999introduction,QBR_peal,bury,,verb,clas1252,sound
+ṢBY_peal,ṢBY,peal,thackston1999introduction,ṢBY_peal,want,,verb,clas1252,III-weak
+ṢBY_ethpeel,ṢBY,ethpeel,thackston1999introduction,ṢBY_ethpeel,want,,verb,clas1252,III-weak
+QBʿ_peal,QBʿ,peal,thackston1999introduction,QBʿ_peal,fasten,,verb,clas1252,sound
+QBʿ_ethpeel,QBʿ,ethpeel,thackston1999introduction,QBʿ_ethpeel,be set up,,verb,clas1252,sound
+QDY_pael,QDY,pael,thackston1999introduction,QDY_pael,retain,,verb,clas1252,III-weak
+ṢBT_pael,ṢBT,pael,thackston1999introduction,ṢBT_pael,set in order,,verb,clas1252,sound
+ṢHY_peal,ṢHY,peal,thackston1999introduction,ṢHY_peal,thirst,,verb,clas1252,III-weak
+QDM_peal,QDM,peal,thackston1999introduction,QDM_peal,go before,,verb,clas1252,sound
+QDM_pael,QDM,pael,thackston1999introduction,QDM_pael,precede,,verb,clas1252,sound
+QDŠ_pael,QDŠ,pael,thackston1999introduction,QDŠ_pael,sanctify,,verb,clas1252,sound
+QDŠ_ethpaal,QDŠ,ethpaal,thackston1999introduction,QDŠ_ethpaal,be snacitfied,,verb,clas1252,sound
+QWM_peal,QWM,peal,thackston1999introduction,QWM_peal,rise up,,verb,clas1252,II-weak
+QWM_ethpaal,QWM,ethpaal,thackston1999introduction,QWM_ethpaal,be established,,verb,clas1252,II-weak
+QṬL_peal,QṬL,peal,thackston1999introduction,QṬL_peal,kill,,verb,clas1252,sound
+QṬL_pael,QṬL,pael,thackston1999introduction,QṬL_pael,slaughter,,verb,clas1252,sound
+QṬL_ethpeel,QṬL,ethpeel,thackston1999introduction,QṬL_ethpeel,be killed,,verb,clas1252,sound
+QNY_peal,QNY,peal,thackston1999introduction,QNY_peal,acquire,,verb,clas1252,III-weak
+QNṬ_afel,QNṬ,afel,thackston1999introduction,QNṬ_afel,make fear,,verb,clas1252,sound
+QPL_ethpeel,QPL,ethpeel,thackston1999introduction,QPL_ethpeel,be rubbed,,verb,clas1252,sound
+QPS_ethpeel,QPS,ethpeel,thackston1999introduction,QPS_ethpeel,withdraw,,verb,clas1252,sound
+QṢY_peal,QṢY,peal,thackston1999introduction,QṢY_peal,break,,verb,clas1252,III-weak
+QṢY_ethpeel,QṢY,ethpeel,thackston1999introduction,QṢY_ethpeel,break (bread),,verb,clas1252,III-weak
+QṢ_peal,QṢ,peal,thackston1999introduction,QṢ_peal,come to an agreement,,verb,clas1252,geminate
+QRY_peal,QRY,peal,thackston1999introduction,QRY_peal,call,,verb,clas1252,III-weak
+QRY_ethpeel,QRY,ethpeel,thackston1999introduction,QRY_ethpeel,be called,,verb,clas1252,III-weak
+RDY_peal,RDY,peal,thackston1999introduction,RDY_peal,proceed,,verb,clas1252,III-weak
+RDP_peal,RDP,peal,thackston1999introduction,RDP_peal,follow,,verb,clas1252,sound
+RHB_ethpaal,RHB,ethpaal,thackston1999introduction,RHB_ethpaal,be terrified,,verb,clas1252,sound
+QRM_peal,QRM,peal,thackston1999introduction,QRM_peal,overlay,,verb,clas1252,sound
+QR_peal,QR,peal,thackston1999introduction,QR_peal,get cold,,verb,clas1252,geminate
+QŠY_ethpaal,QŠY,ethpaal,thackston1999introduction,QŠY_ethpaal,be difficult,,verb,clas1252,III-weak
+RWḤ_pael,RWḤ,pael,thackston1999introduction,RWḤ_pael,soften,,verb,clas1252,II-weak
+RWM_afel,RWM,afel,thackston1999introduction,RWM_afel,raide up,,verb,clas1252,II-weak
+RWM_ettafal,RWM,ettafal,thackston1999introduction,RWM_ettafal,be lifted,,verb,clas1252,II-weak
+RGM_peal,RGM,peal,thackston1999introduction,RGM_peal,stone,,verb,clas1252,sound
+RGŠ_afel,RGŠ,afel,thackston1999introduction,RGŠ_afel,feel,,verb,clas1252,sound
+RḤM_peal,RḤM,peal,thackston1999introduction,RḤM_peal,love,,verb,clas1252,sound
+RḤM_pael,RḤM,pael,thackston1999introduction,RḤM_pael,have mercy,,verb,clas1252,sound
+RḤQ_afel,RḤQ,afel,thackston1999introduction,RḤQ_afel,remove,,verb,clas1252,sound
+RṬN_peal,RṬN,peal,thackston1999introduction,RṬN_peal,murmur,,verb,clas1252,sound
+RKB_peal,RKB,peal,thackston1999introduction,RKB_peal,mount,,verb,clas1252,sound
+RKN_afel,RKN,afel,thackston1999introduction,RKN_afel,bow (tr.),,verb,clas1252,sound
+RKN_ethpeel,RKN,ethpeel,thackston1999introduction,RKN_ethpeel,bow _intr.),,verb,clas1252,sound
+RMZ_peal,RMZ,peal,thackston1999introduction,RMZ_peal,make gestures,,verb,clas1252,sound
+RNY_peal,RNY,peal,thackston1999introduction,RNY_peal,reflect,,verb,clas1252,III-weak
+RS_peal,RS,peal,thackston1999introduction,RS_peal,sprinkle,,verb,clas1252,geminate
+RʿY_peal,RʿY,peal,thackston1999introduction,RʿY_peal,tend,,verb,clas1252,III-weak
+RʿY_pael,RʿY,pael,thackston1999introduction,RʿY_pael,appease,,verb,clas1252,III-weak
+RʿL_afel,RʿL,afel,thackston1999introduction,RʿL_afel,make tremble,,verb,clas1252,sound
+RPY_ethpaal,RPY,ethpaal,thackston1999introduction,RPY_ethpaal,become weak,,verb,clas1252,III-weak
+RQ_peal,RQ,peal,thackston1999introduction,RQ_peal,spit,,verb,clas1252,geminate
+RŠM_peal,RŠM,peal,thackston1999introduction,RŠM_peal,draw,,verb,clas1252,sound
+RTM_pael,RTM,pael,thackston1999introduction,RTM_pael,say gently,,verb,clas1252,sound
+ŠBḤ_pael,ŠBḤ,pael,thackston1999introduction,ŠBḤ_pael,praise,,verb,clas1252,sound
+ŠBḤ_ethpaal,ŠBḤ,ethpaal,thackston1999introduction,ŠBḤ_ethpaal,be prained,,verb,clas1252,sound
+ŠBQ_peal,ŠBQ,peal,thackston1999introduction,ŠBQ_peal,leave,,verb,clas1252,sound
+ŠBQ_ethpeel,ŠBQ,ethpeel,thackston1999introduction,ŠBQ_ethpeel,be abandoned,,verb,clas1252,sound
+ŠGŠ_ethpeel,ŠGŠ,ethpeel,thackston1999introduction,ŠGŠ_ethpeel,be troubled,,verb,clas1252,sound
+ŠDY_peal,ŠDY,peal,thackston1999introduction,ŠDY_peal,cast down,,verb,clas1252,III-weak
+ŠDR_pael,ŠDR,pael,thackston1999introduction,ŠDR_pael,send,,verb,clas1252,sound
+ŠDR_ethpaal,ŠDR,ethpaal,thackston1999introduction,ŠDR_ethpaal,be sent,,verb,clas1252,sound
+ŠLḤ_peal,ŠLḤ,peal,thackston1999introduction,ŠLḤ_peal,send,,verb,clas1252,sound
+ŠLḤ_ethpeel,ŠLḤ,ethpeel,thackston1999introduction,ŠLḤ_ethpeel,be sent,,verb,clas1252,sound
+ŠWG_afel,ŠWG,afel,thackston1999introduction,ŠWG_afel,wash,,verb,clas1252,II-weak
+ŠLṬ_pael,ŠLṬ,pael,thackston1999introduction,ŠLṬ_pael,put in authority,,verb,clas1252,sound
+ŠLṬ_ethpaal,ŠLṬ,ethpaal,thackston1999introduction,ŠLṬ_ethpaal,gain dominion,,verb,clas1252,sound
+ŠWṬ_peal,ŠWṬ,peal,thackston1999introduction,ŠWṬ_peal,treat with contempt,,verb,clas1252,II-weak
+ŠWN_pael,ŠWN,pael,thackston1999introduction,ŠWN_pael,appease,,verb,clas1252,II-weak
+ŠLM_peal,ŠLM,peal,thackston1999introduction,ŠLM_peal,be finished,,verb,clas1252,sound
+ŠLM_pael,ŠLM,pael,thackston1999introduction,ŠLM_pael,finish (tr.),,verb,clas1252,sound
+ŠLM_afel,ŠLM,afel,thackston1999introduction,ŠLM_afel,betray,,verb,clas1252,sound
+ŠLM_ethpaal,ŠLM,ethpaal,thackston1999introduction,ŠLM_ethpaal,be finished,,verb,clas1252,sound
+ŠḤQ_ethpaal,ŠḤQ,ethpaal,thackston1999introduction,ŠḤQ_ethpaal,be vexed,,verb,clas1252,sound
+ŠMH_ethpaal,ŠMH,ethpaal,thackston1999introduction,ŠMH_ethpaal,be named,,verb,clas1252,sound
+ŠMṬ_peal,ŠMṬ,peal,thackston1999introduction,ŠMṬ_peal,unsheathe,,verb,clas1252,sound
+ŠMʿ_peal,ŠMʿ,peal,thackston1999introduction,ŠMʿ_peal,hear,,verb,clas1252,sound
+ŠMʿ_afel,ŠMʿ,afel,thackston1999introduction,ŠMʿ_afel,make hear,,verb,clas1252,sound
+ŠMʿ_ethpeel,ŠMʿ,ethpeel,thackston1999introduction,ŠMʿ_ethpeel,be heard,,verb,clas1252,sound
+ŠMR_ethpaal,ŠMR,ethpaal,thackston1999introduction,ŠMR_ethpaal,be released,,verb,clas1252,sound
+ŠLY_peal,ŠLY,peal,thackston1999introduction,ŠLY_peal,draw out,,verb,clas1252,III-weak
+ŠMŠ_pael,ŠMŠ,pael,thackston1999introduction,ŠMŠ_pael,serve,,verb,clas1252,sound
+ŠNY_pael,ŠNY,pael,thackston1999introduction,ŠNY_pael,depart,,verb,clas1252,III-weak
+ŠR_pael,ŠR,pael,thackston1999introduction,ŠR_pael,fix firmly,,verb,clas1252,geminate
+ŠR_afel,ŠR,afel,thackston1999introduction,ŠR_afel,confirm,,verb,clas1252,geminate
+ŠNQ_pael,ŠNQ,pael,thackston1999introduction,ŠNQ_pael,inflict pain,,verb,clas1252,sound
+ŠʿY_ethpaal,ŠʿY,ethpaal,thackston1999introduction,ŠʿY_ethpaal,tell,,verb,clas1252,III-weak
+TBʿ_peal,TBʿ,peal,thackston1999introduction,TBʿ_peal,seek,,verb,clas1252,sound
+TBR_peal,TBR,peal,thackston1999introduction,TBR_peal,break,,verb,clas1252,sound
+TBR_ethpeel,TBR,ethpeel,thackston1999introduction,TBR_ethpeel,be broken,,verb,clas1252,sound
+ŠQY_afel,ŠQY,afel,thackston1999introduction,ŠQY_afel,give to drink,,verb,clas1252,III-weak
+ŠQL_peal,ŠQL,peal,thackston1999introduction,ŠQL_peal,remove,,verb,clas1252,sound
+ŠQL_afel,ŠQL,afel,thackston1999introduction,ŠQL_afel,set forth,,verb,clas1252,sound
+ŠQL_ethpeel,ŠQL,ethpeel,thackston1999introduction,ŠQL_ethpeel,be removed,,verb,clas1252,sound
+ŠRY_peal,ŠRY,peal,thackston1999introduction,ŠRY_peal,stop,,verb,clas1252,III-weak
+ŠRY_pael,ŠRY,pael,thackston1999introduction,ŠRY_pael,begin,,verb,clas1252,III-weak
+ŠRY_afel,ŠRY,afel,thackston1999introduction,ŠRY_afel,make dwell,,verb,clas1252,III-weak
+TWB_peal,TWB,peal,thackston1999introduction,TWB_peal,repent,,verb,clas1252,II-weak
+TNY_peal,TNY,peal,thackston1999introduction,TNY_peal,repeat,,verb,clas1252,III-weak
+TQN_pael,TQN,pael,thackston1999introduction,TQN_pael,prepare,,verb,clas1252,sound
+TQN_afel,TQN,afel,thackston1999introduction,TQN_afel,set in order,,verb,clas1252,sound
+TQN_ethpaal,TQN,ethpaal,thackston1999introduction,TQN_ethpaal,be constituted,,verb,clas1252,sound
+TQP_peal,TQP,peal,thackston1999introduction,TQP_peal,grow strong,,verb,clas1252,sound
+TKL_ethpeel,TKL,ethpeel,thackston1999introduction,TKL_ethpeel,trust,,verb,clas1252,sound
+TLY_peal,TLY,peal,thackston1999introduction,TLY_peal,lift up,,verb,clas1252,III-weak
+TLY_ethpeel,TLY,ethpeel,thackston1999introduction,TLY_ethpeel,be hung,,verb,clas1252,III-weak
+TLḤ_peal,TLḤ,peal,thackston1999introduction,TLḤ_peal,rend,,verb,clas1252,sound
+TRʿ_peal,TRʿ,peal,thackston1999introduction,TRʿ_peal,break through,,verb,clas1252,sound
+TMH_peal,TMH,peal,thackston1999introduction,TMH_peal,be astonished,,verb,clas1252,sound

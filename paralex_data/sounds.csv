@@ -1,0 +1,60 @@
+"sound_id","label","IPA","thackston1999introduction","comment"
+"p","voiceless bilabial stop consonant","p","p",
+"b","voiced bilabial stop consonant","b","b",
+"t","voiceless alveolar stop consonant","t","t",
+"d","voiced alveolar stop consonant","d","d",
+"k","voiceless velar stop consonant","k","k",
+"g","voiced velar stop consonant","g","g",
+"ɸ","voiceless bilabial fricative consonant","ɸ","p̱",
+"β","voiced bilabial fricative consonant","β","ḇ",
+"θ","voiceless dental fricative consonant","θ","ṯ",
+"ð","voiced dental fricative consonant","ð","ḏ",
+"x","voiceless velar fricative consonant","x","ḵ",
+"ɣ","voiced velar fricative consonant","ɣ","g̱",
+"tɣ","velarized voiceless alveolar stop consonant","tˠ","ṭ",
+"sɣ","velarized voiceless alveolar sibilant fricative consonant","sˠ","ṣ",
+"s","voiceless alveolar sibilant fricative consonant","s","s",
+"z","voiced alveolar sibilant fricative consonant","z","z",
+"ʃ","voiceless post-alveolar sibilant fricative consonant","ʃ","š",
+"h","voiceless glottal fricative consonant","h","h",
+"ħ","voiceless pharyngeal fricative consonant","ħ","ḥ",
+"ʕ","voiced pharyngeal fricative consonant","ʕ","ʿ",
+"ʔ","voiceless glottal stop consonant","ʔ","ʾ",
+"m","voiced bilabial nasal consonant","m","m",
+"n","voiced alveolar nasal consonant","n","n",
+"l","voiced alveolar lateral approximant consonant","l","l",
+"r","voiced alveolar trill consonant","r","r",
+"w","voiced labio-velar approximant consonant","w","w",
+"j","voiced palatal approximant consonant","j","y",
+"a","unrounded open front vowel","a","a",
+"a:","long unrounded open front vowel","aː","ā",
+"ɛ","unrounded open-mid front vowel","ɛ","e",
+"ɛ:","long unrounded open-mid front vowel","ɛː","ē",
+"e:","long unrounded close-mid front vowel","eː","ê","Merged with ē in eastern Syriac, ī in western Syriac."
+"i:","long unrounded close front vowel","iː","i","Non-contrastive length"
+"o","rounded close-mid back vowel","o","o","In West Syriac merged with u"
+"o:","long rounded close-mid back vowel","oː","ō",
+"u:","long rounded close back vowel","uː","u","Non-contrastive length"
+"q","voiceless uvular stop consonant","q","q","Behaves as an emphatic equivalent of k"
+"p:","long voiceless bilabial stop consonant","pː","pp","Restricted to geminate templates"
+"b:","long voiced bilabial stop consonant","bː","bb","Restricted to geminate templates"
+"t:","long voiceless alveolar stop consonant","tː","tt","Restricted to geminate templates"
+"d:","long voiced alveolar stop consonant","dː","dd","Restricted to geminate templates"
+"k:","long voiceless velar stop consonant","kː","kk","Restricted to geminate templates"
+"g:","long voiced velar stop consonant","gː","gg","Restricted to geminate templates"
+"tɣ:","long velarized voiceless alveolar stop consonant","tˠː","ṭṭ","Restricted to geminate templates"
+"sɣ:","long velarized voiceless alveolar sibilant fricative consonant","sˠː","ṣṣ","Restricted to geminate templates"
+"s:","long voiceless alveolar sibilant fricative consonant","sː","ss","Restricted to geminate templates"
+"z:","long voiced alveolar sibilant fricative consonant","zː","zz","Restricted to geminate templates"
+"ʃ:","long voiceless post-alveolar sibilant fricative consonant","ʃː","šš","Restricted to geminate templates"
+"h:","long voiceless glottal fricative consonant","hː","hh","Restricted to geminate templates"
+"ħ:","long voiceless pharyngeal fricative consonant","ħː","ḥḥ","Restricted to geminate templates"
+"ʕ:","long voiced pharyngeal fricative consonant","ʕː","ʿʿ","Restricted to geminate templates"
+"ʔ:","long voiceless glottal stop consonant","ʔː","ʾʾ","Restricted to geminate templates"
+"m:","long voiced bilabial nasal consonant","mː","mm","Restricted to geminate templates"
+"n:","long voiced alveolar nasal consonant","nː","nn","Restricted to geminate templates"
+"l:","long voiced alveolar lateral approximant consonant","lː","ll","Restricted to geminate templates"
+"r:","long voiced alveolar trill consonant","rː","rr","Restricted to geminate templates"
+"w:","long voiced labio-velar approximant consonant","wː","ww","Restricted to geminate templates"
+"j:","long voiced palatal approximant consonant","jː","yy","Restricted to geminate templates"
+"q:","long voiceless uvular stop consonant","qː","qq","Restricted to geminate templates"

@@ -1,0 +1,31 @@
+"morphosyntactic_specification","prefix","suffix","restrict_to_classes","restrict_to_binyanim","Notes"
+"pst.pfv.ind.1.sg",,"e t",,,
+"pst.pfv.ind.1.pl",,"n",,,
+"pst.pfv.ind.1.pl;ipfv.ind.1.pl",,"n a n",,,
+"pst.pfv.ind.2.sg",,"t",,,
+"pst.pfv.ind.2.masc.pl;ipfv.ind.2.masc.pl",,"t o n",,,
+"pst.pfv.ind.2.fem.pl;ipfv.ind.2.fem.pl",,"t ē n",,,
+"pst.pfv.ind.3.masc.pl;imp.masc.pl",,"u n","sound,II-weak,I-y,geminate,I-ālap,II-ālap",,"Optional suffix (unavailable for III-weak). Vowel reduction applies as if this suffix was not present."
+"pst.pfv.ind.3.masc.pl;imp.masc.pl",,,,,
+"pst.pfv.ind.3.fem.sg",,"a t",,,
+"pst.pfv.ind.3.fem.pl;imp.fem.pl",,"ē n","sound,II-weak,I-y,geminate,I-ālap,II-ālap",,"Optional suffix (unavailable for III-weak). Vowel reduction applies as if this suffix was not present."
+"pst.pfv.ind.3.fem.pl;imp.fem.pl",,,,,
+"pst.pfv.ind.3.masc.sg",,,,,
+"fut.3.masc.sg;irr.3.masc.sg;fut.1.pl;irr.1.pl","n e",,,,
+"fut.3.fem.sg;fut.2.masc.sg;irr.3.fem.sg;irr.2.masc.sg","t e",,,,
+"fut.2.fem.sg;irr.2.fem.sg","t e","i n",,,
+"fut.1.sg;irr.1.sg","ʾ e",,,"peal,pael,ethpeel,ethpaal,ettafal","Not in afel"
+"fut.1.sg;irr.1.sg",,,,"afel","Only in afel"
+"fut.3.masc.pl;irr.3.masc.pl","n e","u n",,,
+"fut.3.fem.pl;irr.3.fem.pl","n e","ā n",,,
+"fut.2.masc.pl;irr.2.masc.pl","t e","u n",,,
+"fut.2.fem.pl;irr.2.fem.pl","t e","ā n",,,
+"imp.sg",,,,,
+"ptcp",,,,,
+"ipfv.ind.1.sg",,"n ā",,,
+"ipfv.ind.2.sg",,"a t t",,,"Vowel reduction applies as if this suffix was not present."
+"ipfv.ind.3.sg",,,,,
+"ipfv.ind.3.masc.pl",,"e n n o n",,,"Optional suffix"
+"ipfv.ind.3.masc.pl",,,,,
+"ipfv.ind.3.fem.pl",,"e n n ē n",,,"Optional suffix"
+"ipfv.ind.3.fem.pl",,,,,

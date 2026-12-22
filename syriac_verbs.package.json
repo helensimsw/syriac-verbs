@@ -1,0 +1,1082 @@
+{
+  "name": "syriac_verbs",
+  "title": "Classical Syriac Verbal Paradigms",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution Share-Alike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Sims-Williams, Helen",
+      "role": "author"
+    },
+    {
+      "title": "Karim, Shuan Osman",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "Aramaic",
+    "Syriac",
+    "Classical Syriac",
+    "paradigms",
+    "paralex"
+  ],
+  "version": "1.0",
+  "resources": [
+    {
+      "name": "sources",
+      "type": "file",
+      "title": "Sources",
+      "description": "Bibliographical references.",
+      "path": "paralex_data/sources.bib",
+      "scheme": "file",
+      "format": "bib",
+      "mediatype": "text/x-bibtex",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "cells",
+      "type": "table",
+      "title": "Paradigm cells",
+      "path": "paralex_data/cells.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "cells-schema",
+        "fields": [
+          {
+            "name": "cell_id",
+            "type": "string",
+            "title": "Cell identifier",
+            "description": "The set of feature values as would appear in a gloss, separated by dots, eg. prs.ind.1sg or f.pl",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "(ipfv|masc|pass|ptcp|pfv|pst|fut|fem|ind|imp|irr|act|inf|sg|pl|1|2|3)(\\.(ipfv|masc|pass|ptcp|pfv|pst|fut|fem|ind|imp|irr|act|inf|sg|pl|1|2|3))*"
+            }
+          },
+          {
+            "name": "traditional_label",
+            "type": "string",
+            "title": "traditional label",
+            "description": "Label for the cell in traditional terminology of Syriac grammar",
+            "constraints": {
+              "required": true
+            }
+          },
+
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          },
+          {
+            "name": "POS",
+            "type": "string",
+            "title": "Part of Speech",
+            "description": "The relevant part of speech for this item. This must refer to a PartOfSpeech entity from the lexinfo (https://lexinfo.net/) ontology. Multiple semi-colon separated values are allowed.",
+            "constraints": {
+              "pattern": "(interrogativeMultiplicativeNumeral|indefiniteMultiplicativeNumeral|interrogativeRelativePronoun|interrogativeCardinalNumeral|interrogativeOrdinalNumeral|reflexivePossessivePronoun|presentParticipleAdjective|irreflexivePersonalPronoun|fusedPrepositionDeterminer|possessiveRelativePronoun|indefiniteCardinalNumeral|indefiniteOrdinalNumeral|reflexivePersonalPronoun|subordinatingConjunction|interrogativeDeterminer|fusedPrepositionPronoun|pastParticipleAdjective|coordinatingConjunction|demonstrativeDeterminer|affixedPersonalPronoun|fusedPronounAuxiliary|strongPersonalPronoun|exclamativeDeterminer|multiplicativeNumeral|interrogativeParticle|demonstrativePronoun|coordinationParticle|indefiniteDeterminer|unclassifiedParticle|possessiveDeterminer|interrogativePronoun|conditionalParticle|prepositionalAdverb|compoundPreposition|comparativeParticle|distinctiveParticle|possessiveAdjective|superlativeParticle|reflexiveDeterminer|affirmativeParticle|weakPersonalPronoun|participleAdjective|presentativePronoun|possessiveParticle|infinitiveParticle|relativeDeterminer|existentialPronoun|generalizationWord|qualifierAdjective|exclamativePronoun|conditionalPronoun|possessivePronoun|collectivePronoun|reciprocalPronoun|indefinitePronoun|impersonalPronoun|indefiniteArticle|fusedPreposition|ordinalAdjective|partitiveArticle|closeParenthesis|adverbialPronoun|pronominalAdverb|relativeParticle|negativeParticle|suspensionPoints|exclamativePoint|relativePronoun|emphaticPronoun|cardinalNumeral|numeralFraction|personalPronoun|openParenthesis|negativePronoun|allusivePronoun|definiteArticle|diminutiveNoun|genericNumeral|futureParticle|circumposition|invertedComma|generalAdverb|deficientVerb|interjection|postposition|questionMark|adjective-na|relationNoun|conjunction|adjective-i|punctuation|preposition|adposition|determiner|commonNoun|properNoun|adjective|semiColon|plainVerb|lightVerb|auxiliary|particle|mainVerb|numeral|article|pronoun|adverb|symbol|letter|bullet|copula|colon|point|comma|modal|slash|verb|noun)(;(interrogativeMultiplicativeNumeral|indefiniteMultiplicativeNumeral|interrogativeRelativePronoun|interrogativeCardinalNumeral|interrogativeOrdinalNumeral|reflexivePossessivePronoun|presentParticipleAdjective|irreflexivePersonalPronoun|fusedPrepositionDeterminer|possessiveRelativePronoun|indefiniteCardinalNumeral|indefiniteOrdinalNumeral|reflexivePersonalPronoun|subordinatingConjunction|interrogativeDeterminer|fusedPrepositionPronoun|pastParticipleAdjective|coordinatingConjunction|demonstrativeDeterminer|affixedPersonalPronoun|fusedPronounAuxiliary|strongPersonalPronoun|exclamativeDeterminer|multiplicativeNumeral|interrogativeParticle|demonstrativePronoun|coordinationParticle|indefiniteDeterminer|unclassifiedParticle|possessiveDeterminer|interrogativePronoun|conditionalParticle|prepositionalAdverb|compoundPreposition|comparativeParticle|distinctiveParticle|possessiveAdjective|superlativeParticle|reflexiveDeterminer|affirmativeParticle|weakPersonalPronoun|participleAdjective|presentativePronoun|possessiveParticle|infinitiveParticle|relativeDeterminer|existentialPronoun|generalizationWord|qualifierAdjective|exclamativePronoun|conditionalPronoun|possessivePronoun|collectivePronoun|reciprocalPronoun|indefinitePronoun|impersonalPronoun|indefiniteArticle|fusedPreposition|ordinalAdjective|partitiveArticle|closeParenthesis|adverbialPronoun|pronominalAdverb|relativeParticle|negativeParticle|suspensionPoints|exclamativePoint|relativePronoun|emphaticPronoun|cardinalNumeral|numeralFraction|personalPronoun|openParenthesis|negativePronoun|allusivePronoun|definiteArticle|diminutiveNoun|genericNumeral|futureParticle|circumposition|invertedComma|generalAdverb|deficientVerb|interjection|postposition|questionMark|adjective-na|relationNoun|conjunction|adjective-i|punctuation|preposition|adposition|determiner|commonNoun|properNoun|adjective|semiColon|plainVerb|lightVerb|auxiliary|particle|mainVerb|numeral|article|pronoun|adverb|symbol|letter|bullet|copula|colon|point|comma|modal|slash|verb|noun))*"
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#POS"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "primaryKey": [
+          "cell_id"
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#Cell"
+    },
+    {
+      "name": "features-values",
+      "type": "table",
+      "title": "Grammatical features values",
+      "path": "paralex_data/features-values.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "features-values-schema",
+        "fields": [
+          {
+            "name": "value_id",
+            "type": "string",
+            "title": "Grammatical Feature value identifier",
+            "description": "Identifier for the grammatical feature value (as found in the cell)",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "unimorph_label",
+            "type": "string",
+            "title": "unimorph label",
+            "description": "correponding label in the UniMorph schema (https://unimorph.github.io/schema/)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "title": "label for this row",
+            "description": "A human readable label for the row.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#label"
+          },
+          {
+            "name": "feature",
+            "type": "string",
+            "title": "feature",
+            "description": "The name of the dimension of this feature, eg. case, tense, modality, voice, force, gender, evidentiality, person, number, polarity...",
+            "constraints": {
+              "required": true
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#feature"
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          },
+          {
+            "name": "canonical_order",
+            "type": "integer",
+            "title": "Sorting order for visual presentation",
+            "description": "The order in which items are canonically presented. Use integers to represent relative order, order is used per-item.",
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#canonical_order"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "primaryKey": [
+          "value_id"
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#FeatureValue"
+    },
+    {
+      "name": "forms",
+      "type": "table",
+      "title": "Inflected forms",
+      "path": "paralex_data/forms.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "forms-schema",
+        "fields": [
+          {
+            "name": "form_id",
+            "type": "string",
+            "title": "Form table row identifiers",
+            "description": "These identifiers are specific to form, lexeme, cell triples.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "lexeme",
+            "type": "string",
+            "title": "Reference to a lexeme identifier",
+            "description": "Lexeme identifiers must be unique to paradigms.",
+            "constraints": {
+              "required": true
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#lexeme"
+          },
+          {
+            "name": "cell",
+            "type": "string",
+            "title": "Reference to a cell identifier",
+            "description": "The set of feature values as would appear in a gloss, separated by dots, eg. prs.ind.1sg or f.pl",
+            "constraints": {
+              "required": true
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#cell"
+          },
+          {
+            "name": "phon_form",
+            "type": "string",
+            "title": "Inflected form (phonemic or phonetic)",
+            "description": "The form, given in phonemic or phonetic notation, with sounds separated by spaces",
+            "missingValues": [
+              "#DEF#",
+              "#MISSING#"
+            ],
+            "constraints": {
+              "pattern": "(tɣ:|sɣ:|tɣ|sɣ|a:|ɛ:|e:|i:|o:|u:|p:|b:|t:|d:|k:|g:|s:|z:|ʃ:|h:|ħ:|ʕ:|ʔ:|m:|n:|l:|r:|w:|j:|q:|p|b|t|d|k|g|ɸ|β|θ|ð|x|ɣ|s|z|ʃ|h|ħ|ʕ|ʔ|m|n|l|r|w|j|a|ɛ|o|q)( (tɣ:|sɣ:|tɣ|sɣ|a:|ɛ:|e:|i:|o:|u:|p:|b:|t:|d:|k:|g:|s:|z:|ʃ:|h:|ħ:|ʕ:|ʔ:|m:|n:|l:|r:|w:|j:|q:|p|b|t|d|k|g|ɸ|β|θ|ð|x|ɣ|s|z|ʃ|h|ħ|ʕ|ʔ|m|n|l|r|w|j|a|ɛ|o|q))*"
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#phon_form"
+          },
+          {
+            "name": "orth_form",
+            "type": "string",
+            "title": "Inflected form (orthographic)",
+            "description": "The form, given orthographically",
+            "missingValues": [
+              "#DEF#",
+              "#MISSING#"
+            ],
+            "constraints": {
+              "pattern": "(p̱|ḇ|ṯ|ḏ|ḵ|g̱|p|b|t|d|k|g|ṭ|ṣ|s|z|š|h|ḥ|ʿ|ʾ|m|n|l|r|w|y|a|ā|e|ē|ê|i|o|ō|u|q)+"
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#orth_form"
+          },
+          {
+            "name": "analysed_phon_form",
+            "type": "string",
+            "title": "Inflected form with analysis, such as segmentation markers (phonemic or phonetic)",
+            "description": "The form, given in phonemic or phonetic notation, with sounds separated by spaces, and analysis markers.",
+            "missingValues": [
+              "#DEF#",
+              "#MISSING#"
+            ],
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#analysed_phon_form"
+          },
+          {
+            "name": "analysed_orth_form",
+            "type": "string",
+            "title": "Inflected form with analysis, such as segmentation markers (orthographic)",
+            "description": "The form, given orthographically, with markers for analysis.",
+            "missingValues": [
+              "#DEF#",
+              "#MISSING#"
+            ],
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#analysed_orth_form"
+          },
+          {
+            "name": "analysis_tag",
+            "type": "string",
+            "title": "Tags for marking separate analyses",
+            "description": "Identifies sets of forms which are related by the same analysis. Eg: forms from two distinct sources, or a more phonetic and a more phonological transcription.",
+            "constraints": {
+              "pattern": "(morphological form|phonological form|phonetic form|abstract form)(\\|(morphological form|phonological form|phonetic form|abstract form))*"
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#analysis_tag"
+          },
+          {
+            "name": "overabundance_tag",
+            "type": "string",
+            "title": "Tags for overabundant forms",
+            "description": "Identifies sets of overabundant forms. For example, overabundant forms across lexemes might belong to a series of regular and irregular forms, or a series of short and long forms, etc.",
+            "constraints": {
+              "pattern": "(alternative form)(\\|(alternative form))*"
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#overabundance_tag"
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "title": "Source",
+            "description": "Reference to a specific source (bibtex key). If used, the dataset should comprise a .bib file where the keys are referenced.",
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#source"
+          },
+          {
+            "name": "POS",
+            "type": "string",
+            "title": "Part of Speech",
+            "description": "The relevant part of speech for this item. This must refer to a PartOfSpeech entity from the lexinfo (https://lexinfo.net/) ontology.",
+            "constraints": {
+              "enum": [
+                "verb",
+                "numeral",
+                "conjunction",
+                "noun",
+                "adposition",
+                "determiner",
+                "article",
+                "adverb",
+                "pronoun",
+                "fusedPreposition",
+                "adjective",
+                "symbol",
+                "particle",
+                "conditionalParticle",
+                "demonstrativePronoun",
+                "interjection",
+                "semiColon",
+                "diminutiveNoun",
+                "possessivePronoun",
+                "prepositionalAdverb",
+                "compoundPreposition",
+                "interrogativeRelativePronoun",
+                "possessiveParticle",
+                "plainVerb",
+                "letter",
+                "interrogativeDeterminer",
+                "relativePronoun",
+                "postposition",
+                "fusedPronounAuxiliary",
+                "interrogativeOrdinalNumeral",
+                "indefiniteOrdinalNumeral",
+                "strongPersonalPronoun",
+                "possessiveRelativePronoun",
+                "ordinalAdjective",
+                "collectivePronoun",
+                "commonNoun",
+                "infinitiveParticle",
+                "comparativeParticle",
+                "partitiveArticle",
+                "invertedComma",
+                "lightVerb",
+                "emphaticPronoun",
+                "distinctiveParticle",
+                "genericNumeral",
+                "possessiveAdjective",
+                "reflexivePossessivePronoun",
+                "colon",
+                "coordinationParticle",
+                "presentParticipleAdjective",
+                "fusedPrepositionPronoun",
+                "cardinalNumeral",
+                "indefiniteDeterminer",
+                "numeralFraction",
+                "questionMark",
+                "generalAdverb",
+                "superlativeParticle",
+                "point",
+                "indefiniteMultiplicativeNumeral",
+                "comma",
+                "closeParenthesis",
+                "futureParticle",
+                "personalPronoun",
+                "reflexivePersonalPronoun",
+                "adverbialPronoun",
+                "reciprocalPronoun",
+                "openParenthesis",
+                "pastParticipleAdjective",
+                "negativePronoun",
+                "relativeDeterminer",
+                "existentialPronoun",
+                "pronominalAdverb",
+                "relativeParticle",
+                "exclamativeDeterminer",
+                "multiplicativeNumeral",
+                "reflexiveDeterminer",
+                "modal",
+                "unclassifiedParticle",
+                "properNoun",
+                "allusivePronoun",
+                "interrogativeCardinalNumeral",
+                "bullet",
+                "subordinatingConjunction",
+                "irreflexivePersonalPronoun",
+                "possessiveDeterminer",
+                "negativeParticle",
+                "indefinitePronoun",
+                "generalizationWord",
+                "coordinatingConjunction",
+                "deficientVerb",
+                "adjective-i",
+                "impersonalPronoun",
+                "indefiniteCardinalNumeral",
+                "adjective-na",
+                "qualifierAdjective",
+                "affirmativeParticle",
+                "mainVerb",
+                "fusedPrepositionDeterminer",
+                "indefiniteArticle",
+                "weakPersonalPronoun",
+                "suspensionPoints",
+                "interrogativeMultiplicativeNumeral",
+                "affixedPersonalPronoun",
+                "auxiliary",
+                "circumposition",
+                "copula",
+                "demonstrativeDeterminer",
+                "participleAdjective",
+                "exclamativePoint",
+                "interrogativePronoun",
+                "presentativePronoun",
+                "punctuation",
+                "definiteArticle",
+                "slash",
+                "exclamativePronoun",
+                "preposition",
+                "conditionalPronoun",
+                "relationNoun",
+                "interrogativeParticle"
+              ]
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#POS"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "primaryKey": [
+          "form_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "cell"
+            ],
+            "reference": {
+              "resource": "cells",
+              "fields": [
+                "cell_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "lexeme"
+            ],
+            "reference": {
+              "resource": "lexemes",
+              "fields": [
+                "lexeme_id"
+              ]
+            }
+          }
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#Form"
+    },
+    {
+      "name": "graphemes",
+      "type": "table",
+      "title": "Graphemes inventory",
+      "path": "paralex_data/graphemes.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "graphemes-schema",
+        "fields": [
+          {
+            "name": "grapheme_id",
+            "type": "string",
+            "title": "grapheme representation",
+            "description": "These identifiers are specific to graphemes.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            },
+            "rdfType": "http://linguistics-ontology.org/gold/2010/Grapheme"
+          },
+          {
+            "name": "sound",
+            "type": "string",
+            "title": "sound",
+            "description": "reference to the corresponding sound id",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": [
+          "grapheme_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "sound"
+            ],
+            "reference": {
+              "resource": "sounds",
+              "fields": [
+                "sound_id"
+              ]
+            }
+          }
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#Grapheme"
+    },
+    {
+      "name": "lexemes",
+      "type": "table",
+      "title": "Lexemes",
+      "path": "paralex_data/lexemes.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "lexemes-schema",
+        "fields": [
+          {
+            "name": "lexeme_id",
+            "type": "string",
+            "title": "Identifier for the lexeme",
+            "description": "Lexeme identifiers. Often, they are identical to the label (lemma). However, they must be unique to paradigms, distinguishing homonyms with different inflection. For example, the animal mouse/mice and the computer peripheric mouse/mouses would both have the label 'mouse' but could be identified by the lexeme identifiers mouse_1 and mouse_2.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "root",
+            "type": "string",
+            "title": "root",
+            "description": "reference to the corresponding root id",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "binyan",
+            "type": "string",
+            "title": "binyan",
+            "description": "binyan of the lexeme (a derivational category of verb derived from the root).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "peal",
+                "pael",
+                "afel",
+                "ethpeel",
+                "ethpaal",
+                "ettafal"
+              ]
+            }
+          },
+          {
+            "name": "inflection_class",
+            "type": "string",
+            "title": "Inflection class identifier",
+            "description": "This identifier groups together lexemes of the same inflection class.",
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#inflection_class"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "title": "Source",
+            "description": "Reference to a specific source (bibtex key). If used, the dataset should comprise a .bib file where the keys are referenced.",
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#source"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "title": "label for this row",
+            "description": "A human readable label for the row.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#label"
+          },
+          {
+            "name": "gloss",
+            "type": "string",
+            "title": "Short meaning, used for glossing.",
+            "description": "Gloss for this lexeme.",
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#gloss"
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          },
+          {
+            "name": "POS",
+            "type": "string",
+            "title": "Part of Speech",
+            "description": "The relevant part of speech for this item. This must refer to a PartOfSpeech entity from the lexinfo (https://lexinfo.net/) ontology.",
+            "constraints": {
+              "enum": [
+                "verb",
+                "numeral",
+                "conjunction",
+                "noun",
+                "adposition",
+                "determiner",
+                "article",
+                "adverb",
+                "pronoun",
+                "fusedPreposition",
+                "adjective",
+                "symbol",
+                "particle",
+                "conditionalParticle",
+                "demonstrativePronoun",
+                "interjection",
+                "semiColon",
+                "diminutiveNoun",
+                "possessivePronoun",
+                "prepositionalAdverb",
+                "compoundPreposition",
+                "interrogativeRelativePronoun",
+                "possessiveParticle",
+                "plainVerb",
+                "letter",
+                "interrogativeDeterminer",
+                "relativePronoun",
+                "postposition",
+                "fusedPronounAuxiliary",
+                "interrogativeOrdinalNumeral",
+                "indefiniteOrdinalNumeral",
+                "strongPersonalPronoun",
+                "possessiveRelativePronoun",
+                "ordinalAdjective",
+                "collectivePronoun",
+                "commonNoun",
+                "infinitiveParticle",
+                "comparativeParticle",
+                "partitiveArticle",
+                "invertedComma",
+                "lightVerb",
+                "emphaticPronoun",
+                "distinctiveParticle",
+                "genericNumeral",
+                "possessiveAdjective",
+                "reflexivePossessivePronoun",
+                "colon",
+                "coordinationParticle",
+                "presentParticipleAdjective",
+                "fusedPrepositionPronoun",
+                "cardinalNumeral",
+                "indefiniteDeterminer",
+                "numeralFraction",
+                "questionMark",
+                "generalAdverb",
+                "superlativeParticle",
+                "point",
+                "indefiniteMultiplicativeNumeral",
+                "comma",
+                "closeParenthesis",
+                "futureParticle",
+                "personalPronoun",
+                "reflexivePersonalPronoun",
+                "adverbialPronoun",
+                "reciprocalPronoun",
+                "openParenthesis",
+                "pastParticipleAdjective",
+                "negativePronoun",
+                "relativeDeterminer",
+                "existentialPronoun",
+                "pronominalAdverb",
+                "relativeParticle",
+                "exclamativeDeterminer",
+                "multiplicativeNumeral",
+                "reflexiveDeterminer",
+                "modal",
+                "unclassifiedParticle",
+                "properNoun",
+                "allusivePronoun",
+                "interrogativeCardinalNumeral",
+                "bullet",
+                "subordinatingConjunction",
+                "irreflexivePersonalPronoun",
+                "possessiveDeterminer",
+                "negativeParticle",
+                "indefinitePronoun",
+                "generalizationWord",
+                "coordinatingConjunction",
+                "deficientVerb",
+                "adjective-i",
+                "impersonalPronoun",
+                "indefiniteCardinalNumeral",
+                "adjective-na",
+                "qualifierAdjective",
+                "affirmativeParticle",
+                "mainVerb",
+                "fusedPrepositionDeterminer",
+                "indefiniteArticle",
+                "weakPersonalPronoun",
+                "suspensionPoints",
+                "interrogativeMultiplicativeNumeral",
+                "affixedPersonalPronoun",
+                "auxiliary",
+                "circumposition",
+                "copula",
+                "demonstrativeDeterminer",
+                "participleAdjective",
+                "exclamativePoint",
+                "interrogativePronoun",
+                "presentativePronoun",
+                "punctuation",
+                "definiteArticle",
+                "slash",
+                "exclamativePronoun",
+                "preposition",
+                "conditionalPronoun",
+                "relationNoun",
+                "interrogativeParticle"
+              ]
+            },
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#POS"
+          },
+          {
+            "name": "language_ID",
+            "type": "string",
+            "title": "Identifier for the language",
+            "description": "Language identifiers should use some standard ID (iso code, glottocode, etc)",
+            "rdfProperty": "https://www.paralex-standard.org/paralex_ontology.xml#language_ID"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "primaryKey": [
+          "lexeme_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "root"
+            ],
+            "reference": {
+              "resource": "roots",
+              "fields": [
+                "root_id"
+              ]
+            }
+          }
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#Lexeme"
+    },
+    {
+      "name": "roots",
+      "type": "table",
+      "path": "paralex_data/roots.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "root_id",
+            "type": "string",
+            "title": "identifier for a root",
+            "description": "the root id identifies a single triconsonantal root",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "inflection_class",
+            "type": "string",
+            "title": "inflection class",
+            "description": "the inflection class associated with the root and all verb lexemes derived from it",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "sound",
+                "geminate",
+                "I-ālap",
+                "I-y",
+                "II-ālap",
+                "II-weak",
+                "III-weak"
+              ]
+            }
+          },
+          {
+            "name": "perfect_vowel_pattern",
+            "type": "string",
+            "title": "perfect vowel pattern",
+            "description": "stem vowel of the past perfective subparadigm, traditionally labelled 'perfect'",
+            "constraints": {
+              "required": false,
+              "enum": [
+                "a",
+                "e"
+              ]
+            }
+          },
+          {
+            "name": "imperfect_vowel_pattern",
+            "type": "string",
+            "title": "imperfect vowel pattern",
+            "description": "stem vowel of the fut/irr subparadigms, traditionally labelled 'imperfect'",
+            "constraints": {
+              "required": false,
+              "enum": [
+                "a",
+                "e",
+                "o"
+              ]
+            }
+          },
+          {
+            "name": "radical_1",
+            "type": "string",
+            "title": "first radical",
+            "description": "First radical of the root",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "radical_2",
+            "type": "string",
+            "title": "second radical",
+            "description": "Second radical of the root",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "radical_3",
+            "type": "string",
+            "title": "third radical",
+            "description": "Third radical of the root",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "title": "source",
+            "description": "bibliographic source",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "title": "label",
+            "description": "label for the root",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "gloss",
+            "type": "string",
+            "title": "gloss",
+            "description": "Basic semantics of the root, common to derived lexemes",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "comment",
+            "description": "comment on the root",
+            "constraints": {
+              "required": false
+            }
+          },
+          {
+            "name": "language_ID",
+            "type": "string",
+            "title": "language ID",
+            "description": "glottocode for the language",
+            "constraints": {
+              "required": false
+            }
+          }
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "radical_1"
+            ],
+            "reference": {
+              "resource": "graphemes",
+              "fields": [
+                "grapheme_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "radical_2"
+            ],
+            "reference": {
+              "resource": "graphemes",
+              "fields": [
+                "grapheme_id"
+              ]
+            }
+          },
+          {
+            "fields": [
+              "radical_3"
+            ],
+            "reference": {
+              "resource": "graphemes",
+              "fields": [
+                "grapheme_id"
+              ]
+            }
+          }
+        ],
+        "PrimaryKey": "root_id"
+      }
+    },
+    {
+      "name": "sounds",
+      "type": "table",
+      "title": "Sound inventory with distinctive features",
+      "path": "paralex_data/sounds.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "sounds-schema",
+        "fields": [
+          {
+            "name": "sound_id",
+            "type": "string",
+            "title": "sound representation",
+            "description": "These identifiers are specific to sounds.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },          
+          {
+            "name": "IPA",
+            "type": "string",
+            "title": "IPA transcription",
+            "description": "corresponding IPA symbol, following CLTS (bipa) (https://doi.org/10.5281/zenodo.10997741)",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "thackston1999introduction",
+            "type": "string",
+            "title": "orthographic transcription",
+            "description": "correponding transcription according to the conventions adopted in: Thackston, Wheeler, 1999. Introduction to Syriac: an elementary grammar with readings from Syriac literature. Ibex publishers, Maryland, USA.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "title": "label for this row",
+            "description": "A human readable label for the row.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#label"
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": [
+          "sound_id"
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#Sound"
+    },
+    {
+      "name": "tags",
+      "type": "table",
+      "title": "Tags mark rows which have commonalities",
+      "path": "paralex_data/tags.csv",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "name": "tags-schema",
+        "fields": [
+          {
+            "name": "tag_id",
+            "type": "string",
+            "title": "Tag id",
+            "description": "The label for a set of forms which have something in common.",
+            "constraints": {
+              "required": true,
+              "unique": true
+            }
+          },
+          {
+            "name": "tag_column_name",
+            "type": "string",
+            "title": "Name of the tag column in the forms table",
+            "description": "The name of the column this tag is used in the forms table",
+            "constraints": {
+              "required": true,
+              "pattern": "[^ ]+_tag"
+            }
+          },
+          {
+            "name": "comment",
+            "type": "string",
+            "title": "Comment",
+            "description": "Human-readable comment.",
+            "rdfProperty": "http://www.w3.org/2000/01/rdf-schema#comment"
+          }
+        ],
+        "fieldsMatch": "subset",
+        "primaryKey": [
+          "tag_id"
+        ]
+      },
+      "rdfType": "https://www.paralex-standard.org/paralex_ontology.xml#Tag"
+    },
+    {
+      "name": "data_sheet",
+      "type": "text",
+      "title": "Data Sheet",
+      "description": "Data Sheet",
+      "path": "paralex_data/data_sheet.md",
+      "scheme": "file",
+      "format": "md",
+      "mediatype": "text/markdown",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "readme",
+      "type": "text",
+      "title": "Read me",
+      "description": "Basic documentation",
+      "path": "paralex_data/readme.md",
+      "scheme": "file",
+      "format": "md",
+      "mediatype": "text/markdown",
+      "encoding": "utf-8"
+    }
+  ],
+  "citation": "Sims-Williams, Helen, and Karim, Shuan Osman. 2026. Classical Syriac Verbal Paradigms [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25500709",
+  "id": "10.5281/zenodo.25500709",
+  "languages_iso639": [
+    "syc"
+  ],
+  "$schema": "https://datapackage.org/profiles/1.0/datapackage.json",
+  "pos": [
+    "noun",
+    "participleAdjective",
+    "verb"
+  ],
+  "paralex-version": "2.3.5"
+}

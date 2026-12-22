@@ -1,0 +1,38 @@
+"grapheme_id","sound","comment"
+"p","p",
+"b","b",
+"t","t",
+"d","d",
+"k","k",
+"g","g",
+"p̱","ɸ","Spirantised version of p"
+"ḇ","β","Spirantised version of b"
+"ṯ","θ","Spirantised version of t"
+"ḏ","ð","Spirantised version of d"
+"ḵ","x","Spirantised version of k"
+"g̱","ɣ","Spirantised version of g"
+"ṭ","tɣ","Velarized/pharyngealized version of t (alt tˤ)"
+"ṣ","sɣ","Velarized/pharyngealized version of s (alt sˤ)"
+"s","s",
+"z","z",
+"š","ʃ",
+"h","h",
+"ḥ","ħ",
+"ʿ","ʕ",
+"ʾ","ʔ",
+"m","m",
+"n","n",
+"l","l",
+"r","r",
+"w","w",
+"y","j",
+"a","a",
+"ā","a:",
+"e","ɛ",
+"ē","ɛ:",
+"ê","e:","In Eastern Syriac equivalent to ē; in Western Syriac merged with ī"
+"i","i:","phonetically long; no distinctive length contrast"
+"o","o","Merged with u in West Syriac"
+"ō","o:",
+"u","u:","phonetically long; no distinctive length contrast"
+"q","q",

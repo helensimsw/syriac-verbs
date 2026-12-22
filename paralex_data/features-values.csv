@@ -1,0 +1,19 @@
+value_id,label,feature,unimorph_label,comment,canonical_order
+pfv,perfective,aspect,pfv,Traditional label 'perfect' corresponds to the past perfective,2
+ipfv,imperfective,aspect,ipfv,Traditionally labelled 'present'.,1
+pst,past,tense,pst,Traditional label 'perfect' corresponds to the past perfective,2
+fut,future,tense,fut,Traditionally labelled 'imperfect'. Also used for irrealis mood,3
+sg,singular,subject number,sg,,1
+pl,plural,subject number,pl,,2
+1,first,subject person,1,,1
+2,second,subject person,2,,2
+3,third,subject person,3,,3
+masc,masculine,subject gender,masc,,1
+fem,feminine,subject gender,fem,,2
+ind,indicative,mood,ind,,1
+imp,imperative,mood,imp,,2
+irr,irrealis,mood,irr,Future indicative = irrealis. Traditionally labelled 'imperfect'.,3
+act,active,voice,act,"Only marked in participles. For ethpeel, ethpaal and ettafal binyanim, which are lexically mediopassive, active voice is semantically middle or passive.",1
+pass,passive,voice,pass,"Only available in participles of peal, afel and pael binyanim. Voice is not inflectionally marked in the rest of the paradigm (it is lexical).",2
+ptcp,participle,part of speech,ptcp,,2
+inf,infinitive,part of speech,inf,UniMorph schema recommends using finiteness feature instead.,3
